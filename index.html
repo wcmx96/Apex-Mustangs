@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Mustangs | Regional Enthusiast Club</title>
+    <style>
+        /* Basic Reset & Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #1a1a1a;
+            border-bottom: 3px solid #ff3333;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ff3333;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff3333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1611245801314-e0e54a26b539?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: #cccccc;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ff3333;
+            color: #ffffff;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #cc0000;
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Grid Layout for Events/About */
+        .main-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 5px solid #ff3333;
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .event-item {
+            border-bottom: 1px solid #333;
+            padding: 15px 0;
+        }
+
+        .event-item:last-child {
+            border-bottom: none;
+        }
+
+        .event-date {
+            color: #ff3333;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">Apex<span>Mustangs</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">The Garage</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Join Club</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Showcase Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Chasing the Horizon Since Day One</h1>
+            <p>From 1964½ classics to modern S650 monsters. All generations. One passion.</p>
+            <a href="#" class="btn">Join the Crew</a>
+        </div>
+    </section>
+
+    <!-- Main Section -->
+    <div class="container">
+        <div class="main-grid">
+            
+            <!-- About Card -->
+            <div class="card">
+                <h2>Who We Are</h2>
+                <p>Welcome to Apex Mustangs, a regional collective of Ford Mustang owners and enthusiasts. We don't care if you drive an inline-6 classic, a pristine Fox Body, a roaring Coyote V8, or a track-ready Shelby—if it wears the pony badge, you have a home here.</p>
+                <br>
+                <p>Our mission is simple: organize epic cruises, host casual cars & coffee meets, share mechanical knowledge, and support our local community. Check out our upcoming events and join us for the next ride!</p>
+            </div>
+
+            <!-- Events Sidebar Card -->
+            <div class="card">
+                <h2>Upcoming Meets</h2>
+                <div class="event-item">
+                    <p class="event-date">June 20</p>
+                    <p><strong>Saturday Cars & Coffee</strong></p>
+                    <p style="color: #888; font-size: 14px;">8:00 AM @ The Pavilions</p>
+                </div>
+                <div class="event-item">
+                    <p class="event-date">July 11</p>
+                    <p><strong>Summer Highway Cruise</strong></p>
+                    <p style="color: #888; font-size: 14px;">9:00 AM Meetup at North Lot</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Simple Footer -->
+    <footer>
+        <p>&copy; 2026 Apex Mustangs. This is a fictional enthusiast group project.</p>
+    </footer>
+
+</body>
+</html>
