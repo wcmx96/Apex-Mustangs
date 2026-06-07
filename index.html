@@ -13,13 +13,25 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
+        /* Carbon Fiber Background */
         body {
-            background-color: #121212;
+            background-color: #151515;
+            background-image: 
+                linear-gradient(30deg, #111 25%, transparent 25%), 
+                linear-gradient(150deg, #111 25%, transparent 25%), 
+                linear-gradient(210deg, #111 25%, transparent 25%), 
+                linear-gradient(330deg, #111 25%, transparent 25%), 
+                linear-gradient(30deg, #111 25%, transparent 25%), 
+                linear-gradient(150deg, #111 25%, transparent 25%), 
+                linear-gradient(210deg, #111 25%, transparent 25%), 
+                linear-gradient(330deg, #111 25%, transparent 25%);
+            background-size: 4px 8px;
             color: #ffffff;
             line-height: 1.6;
+            min-height: 100vh;
         }
 
-        /* Navigation Bar */
+        /* Navigation Bar with High-Performance Redline Accent Line */
         header {
             background-color: #1a1a1a;
             border-bottom: 3px solid #ff3333;
@@ -27,6 +39,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
         }
 
         .nav-container {
@@ -39,7 +52,7 @@
 
         .logo {
             font-size: 24px;
-            font-weight: bold;
+            font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 2px;
         }
@@ -68,10 +81,11 @@
             color: #ff3333;
         }
 
-        /* Hero Section */
+        /* Hero Section with Dark Red Dynamic Pattern */
         .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1611245801314-e0e54a26b539?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
-            height: 60vh;
+            background: linear-gradient(135deg, rgba(20,20,20,0.95) 0%, rgba(150,10,10,0.4) 100%);
+            border-bottom: 1px solid #333;
+            height: 45vh;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -84,14 +98,17 @@
             text-transform: uppercase;
             margin-bottom: 10px;
             letter-spacing: 1px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
         }
 
         .hero-content p {
             font-size: 20px;
             margin-bottom: 20px;
-            color: #cccccc;
+            color: #e0e0e0;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
         }
 
+        /* Redline Glow Button */
         .btn {
             display: inline-block;
             background-color: #ff3333;
@@ -100,44 +117,53 @@
             text-decoration: none;
             font-weight: bold;
             text-transform: uppercase;
-            border-radius: 5px;
-            transition: background 0.3s;
+            border-radius: 4px;
+            box-shadow: 0 0 0px rgba(255, 51, 51, 0);
+            transition: all 0.4s ease-in-out;
         }
 
         .btn:hover {
-            background-color: #cc0000;
+            background-color: #ff1a1a;
+            box-shadow: 0 0 20px rgba(255, 51, 51, 0.8);
+            transform: scale(1.05);
         }
 
-        /* Main Content Container */
+        /* Layout Container */
         .container {
             max-width: 1100px;
             margin: 40px auto;
             padding: 0 20px;
         }
 
-        /* Grid Layout for Events/About */
+        /* Main Grid */
         .main-grid {
             display: grid;
             grid-template-columns: 2fr 1fr;
             gap: 30px;
+            margin-bottom: 40px;
         }
 
         @media (max-width: 768px) {
-            .main-grid {
-                grid-template-columns: 1fr;
+            .main-grid, .gallery-grid {
+                grid-template-columns: 1fr !important;
             }
         }
 
+        /* Translucent Dark Glass Cards with Red Accent Border */
         .card {
-            background-color: #1a1a1a;
+            background-color: rgba(26, 26, 26, 0.85);
+            backdrop-filter: blur(5px);
             padding: 30px;
             border-radius: 8px;
             border-left: 5px solid #ff3333;
+            border-top: 1px solid #333;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
 
         .card h2 {
             margin-bottom: 15px;
             text-transform: uppercase;
+            letter-spacing: 1px;
         }
 
         .event-item {
@@ -154,14 +180,82 @@
             font-weight: bold;
         }
 
+        /* Gallery Section */
+        .gallery-title {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            border-left: 5px solid #ff3333;
+            padding-left: 15px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-card {
+            background-color: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+            border: 1px solid #222;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Verified, clean text placeholders for images */
+        .img-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #252525;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 2px solid #ff3333;
+            color: #888;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px;
+        }
+
+        .img-placeholder span {
+            color: #ff3333;
+            font-size: 18px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .gallery-info {
+            padding: 15px;
+        }
+
+        .gallery-info h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #ff3333;
+        }
+
+        .gallery-info p {
+            font-size: 14px;
+            color: #aaa;
+        }
+
         /* Footer */
         footer {
             background-color: #1a1a1a;
             text-align: center;
             padding: 20px;
-            margin-top: 40px;
+            margin-top: 60px;
             font-size: 14px;
             color: #666;
+            border-top: 1px solid #222;
         }
     </style>
 </head>
@@ -215,6 +309,47 @@
                     <p class="event-date">July 11</p>
                     <p><strong>Summer Highway Cruise</strong></p>
                     <p style="color: #888; font-size: 14px;">9:00 AM Meetup at North Lot</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mustang Member Spotlight Gallery -->
+        <h2 class="gallery-title">Member Spotlight</h2>
+        <div class="gallery-grid">
+            
+            <!-- Car 1: Classic Fastback -->
+            <div class="gallery-card">
+                <div class="img-placeholder">
+                    <span>[ 1967 Fastback ]</span>
+                    Place 'classic-fastback.jpg' here
+                </div>
+                <div class="gallery-info">
+                    <h3>1967 Fastback</h3>
+                    <p>Owner: Marcus T. - Pristine dark-green restoration running a clean numbers-matching V8.</p>
+                </div>
+            </div>
+
+            <!-- Car 2: Modern S550 -->
+            <div class="gallery-card">
+                <div class="img-placeholder">
+                    <span>[ 2021 GT Premium ]</span>
+                    Place '2021-gt.jpg' here
+                </div>
+                <div class="gallery-info">
+                    <h3>2021 GT Premium</h3>
+                    <p>Owner: Sarah L. - Shadow black Coyote packing custom exhaust and a lowering kit.</p>
+                </div>
+            </div>
+
+            <!-- Car 3: Shelby GT350 -->
+            <div class="gallery-card">
+                <div class="img-placeholder">
+                    <span>[ Shelby GT350 ]</span>
+                    Place 'shelby-gt350.jpg' here
+                </div>
+                <div class="gallery-info">
+                    <h3>2019 Shelby GT350</h3>
+                    <p>Owner: David K. - Oxford white track monster rocking the legendary flat-plane crank Voodoo V8.</p>
                 </div>
             </div>
 
